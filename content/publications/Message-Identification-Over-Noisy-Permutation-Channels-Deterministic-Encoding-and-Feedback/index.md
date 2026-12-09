@@ -4,9 +4,10 @@ authors:
 - me
 - Bikash Kumar Dey
 math: true
+doi: "10.1109/ISIT62367.2026.11654043"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: ""
+publishDate: "2026-08-25T00:00:00Z"
 
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
@@ -24,7 +25,7 @@ abstract: |
 
 links:
   - type: pdf
-    url:
+    url: https://ieeexplore.ieee.org/abstract/document/11654043
 
 ---
 
